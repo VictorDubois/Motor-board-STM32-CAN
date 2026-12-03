@@ -33,12 +33,12 @@
 	#ifdef USE_CAN_ODOMETRY
 		constexpr float TICKS_PER_WHEEL_REVOLUTION = M2006_REDUCTION_RATIO * 8096.0; 	// Nb ticks per wheel revolution
 		constexpr float WHEEL_RADIUS_MM = MOTOR_WHEEL_RADIUS_MM;
-		constexpr float VOIE_MM = 160.0; //@todo set
+		constexpr float VOIE_MM = 139.40; //@todo set
 	#else
 		// KV2 dedicated odo
 		constexpr float TICKS_PER_WHEEL_REVOLUTION = 20480.0; 	// Nb ticks per wheel revolution
 		constexpr float WHEEL_RADIUS_MM = 19.91;
-		constexpr float VOIE_MM = 205.10;
+		constexpr float VOIE_MM = 215.659;
 	#endif
 
 	constexpr float MOTOR_RPM_TO_WHEEL_MM_S = MOTOR_WHEEL_RADIUS_MM * M_PI/(60.0 * M2006_REDUCTION_RATIO);
