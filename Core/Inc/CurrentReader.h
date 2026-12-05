@@ -20,9 +20,9 @@ class CurrentReader
     ~CurrentReader(){};
 
   public:
-    virtual int readCurrent(int adcnum);
+    virtual int readCurrent(int adcnum) =0;
     void setCurrent(int adcnum, int16_t a_current){};
-    virtual float getOneAmp();
+    virtual float getOneAmp() =0;
     float getOneMilliAmp() { return getOneAmp()/1000.f; };
 };
 
